@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sugarcloud Bakery – A Little Happiness in Every Bite</title>
+<meta name="description" content="Eggless cakes, pastries, muffins, brownies, cheesecakes and breads from Sugarcloud Bakery, Airport Road, Lalghati, Bhopal. Custom cakes and gift boxes too.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bar">Freshly baked happiness, delivered to your doorstep!</div>
+<header><nav aria-label="Main">
+<a class="logo" href="#home">Sugar<span>cloud</span><small>Bakery</small></a>
+<button id="burger" class="btn alt" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+<div id="links"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#custom">Custom Cakes</a><a href="#combos">Combos &amp; Gifts</a><a href="#about">About Us</a><a href="#contact">Contact</a></div>
+<a class="btn alt" href="#cart" aria-label="Cart">Cart<span class="cnt" id="cnt">0</span></a>
+</nav></header>
+<main id="app"></main>
+<footer><div><b class="logo">Sugarcloud Bakery</b><br>A Little Happiness in Every Bite.<br>
+Call or WhatsApp: <a href="tel:+917974580644">+91 79745 80644</a><br>Lalghati, Airport Road, Bhopal<br>Open 11 a.m. to 9 p.m.<br><small>© Sugarcloud Bakery</small></div></footer>
+<a id="wa" href="#" target="_blank" rel="noopener" aria-label="Order on WhatsApp">WA</a>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
